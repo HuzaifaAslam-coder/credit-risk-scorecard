@@ -10,6 +10,7 @@ import pandas as pd
 from config import REPORTS_DIR, ROOT
 
 FRIENDLY = {
+    "NAME_FAMILY_STATUS": "Family status",
     "EXT_SOURCE_1": "External credit score 1", "EXT_SOURCE_2": "External credit score 2",
     "EXT_SOURCE_3": "External credit score 3", "EXT_SOURCE_MEAN": "Average external credit score",
     "AGE_YEARS": "Age", "YEARS_EMPLOYED": "Years in current job",
