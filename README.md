@@ -31,7 +31,7 @@ Lenders need models they can explain. A customer who is declined has a right to 
 
 **Cut-off:** approve if score is **535** or higher. That approves **88%** of applicants and cuts the default rate among approved loans from 8.1% to **5.9%**. Profit per applicant rises from 0.516 (approve everyone) to 0.566 units.
 
-**Stability:** PSI between train and test scores = **0.000** (stable).
+**Stability:** PSI between train and test scores = **0.000** (stable, as expected with a random split).
 
 **Fairness:** lowest approval-rate ratio between groups is 0.94 for gender and 0.73 for age band (1.00 = equal; below 0.80 is a common warning sign).
 
@@ -57,7 +57,7 @@ Lenders need models they can explain. A customer who is declined has a right to 
 - Years since ID issued (IV 0.036, weak)
 - Provided document 3 (IV 0.029, weak)
 - Region rating (IV 0.029, weak)
-- NAME_FAMILY_STATUS (IV 0.023, weak)
+- Family status (IV 0.023, weak)
 - Loan term (IV 0.021, weak)
 - Car age (IV 0.021, weak)
 <!-- RESULTS_END -->
