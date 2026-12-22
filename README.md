@@ -57,7 +57,7 @@ Lenders need models they can explain. A customer who is declined has a right to 
 - Years since ID issued (IV 0.036, weak)
 - Provided document 3 (IV 0.029, weak)
 - Region rating (IV 0.029, weak)
-- "NAME_FAMILY_STATUS": "Family status",
+- Family status (IV 0.023, weak)
 - Loan term (IV 0.021, weak)
 - Car age (IV 0.021, weak)
 <!-- RESULTS_END -->
