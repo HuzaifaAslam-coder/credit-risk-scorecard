@@ -2,7 +2,7 @@
 
 A points-based credit scorecard, the kind UK banks and lenders use, built on 307,511 loan applications from the [Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk) data. It turns each applicant into a score, a risk band, an approve/decline decision and the top three reasons behind it.
 
-**[Live app](#)** · [Model card](model_card.md) · [Data dictionary](docs/data_dictionary.md)
+**[Live app](https://credit-risk-scorecard-huzaifa.streamlit.app/)** · [Model card](model_card.md) · [Data dictionary](docs/data_dictionary.md)
 
 ![Profit-based cut-off](reports/figures/05_profit_cutoff.png)
 
