@@ -1,0 +1,17 @@
+{
+  "cutoff": 535,
+  "approval_rate": 0.8793,
+  "bad_rate_approved": 0.0594,
+  "profit_per_applicant": 0.5657,
+  "profit_per_applicant_approve_all": 0.5156,
+  "test_default_rate": 0.0807,
+  "psi_train_vs_test": 0.0,
+  "band_edges": [
+    544,
+    562,
+    576,
+    591
+  ],
+  "min_approval_ratio_gender": 0.935,
+  "min_approval_ratio_age": 0.727
+}

@@ -1,0 +1,16 @@
+{
+  "scorecard": {
+    "auc": 0.7383,
+    "gini": 0.4766,
+    "ks": 0.3526,
+    "brier": 0.0693
+  },
+  "lightgbm": {
+    "auc": 0.762,
+    "gini": 0.5241,
+    "ks": 0.3852,
+    "brier": 0.0676
+  },
+  "scorecard_features": 15,
+  "train_gini_scorecard": 0.4737
+}

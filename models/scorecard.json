@@ -1,0 +1,623 @@
+{
+  "factor": 28.85390081777927,
+  "offset": 487.1228762045055,
+  "intercept": -2.4355266778354863,
+  "base_score": 600,
+  "base_odds": 50,
+  "pdo": 20,
+  "features": {
+    "EXT_SOURCE_MEAN": {
+      "type": "numeric",
+      "coef": -0.691460043120474,
+      "edges": [
+        -Infinity,
+        0.3281735821992828,
+        0.413627643679565,
+        0.47333651819208516,
+        0.524441893240622,
+        0.5733558424177408,
+        0.6228158111292155,
+        0.6791088204675502,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 0.3282)",
+        "[0.3282, 0.4136)",
+        "[0.4136, 0.4733)",
+        "[0.4733, 0.5244)",
+        "[0.5244, 0.5734)",
+        "[0.5734, 0.6228)",
+        "[0.6228, 0.6791)",
+        "[0.6791, inf)"
+      ],
+      "points": {
+        "[-inf, 0.3282)": 14,
+        "[0.3282, 0.4136)": 27,
+        "[0.4136, 0.4733)": 35,
+        "[0.4733, 0.5244)": 42,
+        "[0.5244, 0.5734)": 46,
+        "[0.5734, 0.6228)": 52,
+        "[0.6228, 0.6791)": 56,
+        "[0.6791, inf)": 65,
+        "MISSING": 31
+      },
+      "ui": {
+        "median": 0.524441893240622,
+        "low": 0.10869156476542129,
+        "high": 0.7722098101809949,
+        "can_be_missing": true
+      }
+    },
+    "EXT_SOURCE_3": {
+      "type": "numeric",
+      "coef": -0.3999824484215244,
+      "edges": [
+        -Infinity,
+        0.25670557243930026,
+        0.3706496323299817,
+        0.4578995512067301,
+        0.5352762504724826,
+        0.6041125998015721,
+        0.6690566947824041,
+        0.7352209993926424,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 0.2567)",
+        "[0.2567, 0.3706)",
+        "[0.3706, 0.4579)",
+        "[0.4579, 0.5353)",
+        "[0.5353, 0.6041)",
+        "[0.6041, 0.6691)",
+        "[0.6691, 0.7352)",
+        "[0.7352, inf)"
+      ],
+      "points": {
+        "[-inf, 0.2567)": 26,
+        "[0.2567, 0.3706)": 33,
+        "[0.3706, 0.4579)": 36,
+        "[0.4579, 0.5353)": 40,
+        "[0.5353, 0.6041)": 42,
+        "[0.6041, 0.6691)": 44,
+        "[0.6691, 0.7352)": 47,
+        "[0.7352, inf)": 48,
+        "MISSING": 35
+      },
+      "ui": {
+        "median": 0.5352762504724826,
+        "low": 0.06423703753438333,
+        "high": 0.8337869986815019,
+        "can_be_missing": true
+      }
+    },
+    "EXT_SOURCE_1": {
+      "type": "numeric",
+      "coef": -0.13781947413970735,
+      "edges": [
+        -Infinity,
+        0.23654141043623514,
+        0.3348302051825361,
+        0.42084862793086214,
+        0.5061669611458839,
+        0.5901268409798879,
+        0.6752745749644973,
+        0.7657236984386736,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 0.2365)",
+        "[0.2365, 0.3348)",
+        "[0.3348, 0.4208)",
+        "[0.4208, 0.5062)",
+        "[0.5062, 0.5901)",
+        "[0.5901, 0.6753)",
+        "[0.6753, 0.7657)",
+        "[0.7657, inf)"
+      ],
+      "points": {
+        "[-inf, 0.2365)": 34,
+        "[0.2365, 0.3348)": 36,
+        "[0.3348, 0.4208)": 37,
+        "[0.4208, 0.5062)": 38,
+        "[0.5062, 0.5901)": 39,
+        "[0.5901, 0.6753)": 39,
+        "[0.6753, 0.7657)": 40,
+        "[0.7657, inf)": 42,
+        "MISSING": 37
+      },
+      "ui": {
+        "median": 0.5061669611458839,
+        "low": 0.08357864796965803,
+        "high": 0.889273807393281,
+        "can_be_missing": true
+      }
+    },
+    "YEARS_EMPLOYED": {
+      "type": "numeric",
+      "coef": -0.3526673531685497,
+      "edges": [
+        -Infinity,
+        1.4099931553730323,
+        2.8035592060232717,
+        4.503764544832307,
+        7.017111567419575,
+        11.247091033538672,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 1.41)",
+        "[1.41, 2.804)",
+        "[2.804, 4.504)",
+        "[4.504, 7.017)",
+        "[7.017, 11.25)",
+        "[11.25, inf)"
+      ],
+      "points": {
+        "[-inf, 1.41)": 33,
+        "[1.41, 2.804)": 34,
+        "[2.804, 4.504)": 35,
+        "[4.504, 7.017)": 37,
+        "[7.017, 11.25)": 39,
+        "[11.25, inf)": 42,
+        "MISSING": 42
+      },
+      "ui": {
+        "median": 4.503764544832307,
+        "low": 0.30116358658453113,
+        "high": 31.096509240246405,
+        "can_be_missing": true
+      }
+    },
+    "OCCUPATION_TYPE": {
+      "type": "categorical",
+      "coef": -0.3081237332445915,
+      "points": {
+        "Accountants": 43,
+        "Cleaning staff": 36,
+        "Cooking staff": 35,
+        "Core staff": 39,
+        "Drivers": 34,
+        "High skill tech staff": 39,
+        "Laborers": 35,
+        "MISSING": 39,
+        "Managers": 40,
+        "Medicine staff": 38,
+        "OTHER": 35,
+        "Sales staff": 36,
+        "Security staff": 34
+      },
+      "rare": [
+        "HR staff",
+        "IT staff",
+        "Low-skill Laborers",
+        "Private service staff",
+        "Realty agents",
+        "Secretaries",
+        "Waiters/barmen staff"
+      ],
+      "other_points": 35,
+      "ui": {
+        "options": [
+          "Accountants",
+          "Cleaning staff",
+          "Cooking staff",
+          "Core staff",
+          "Drivers",
+          "HR staff",
+          "High skill tech staff",
+          "IT staff",
+          "Laborers",
+          "Low-skill Laborers",
+          "MISSING",
+          "Managers",
+          "Medicine staff",
+          "Private service staff",
+          "Realty agents",
+          "Sales staff",
+          "Secretaries",
+          "Security staff",
+          "Waiters/barmen staff"
+        ],
+        "default": "MISSING"
+      }
+    },
+    "ORGANIZATION_TYPE": {
+      "type": "categorical",
+      "coef": -0.26081748959339873,
+      "points": {
+        "Business Entity Type 1": 37,
+        "Business Entity Type 2": 37,
+        "Business Entity Type 3": 36,
+        "Construction": 34,
+        "Government": 38,
+        "Industry: type 3": 35,
+        "Industry: type 9": 38,
+        "Kindergarten": 38,
+        "MISSING": 40,
+        "Medicine": 38,
+        "OTHER": 38,
+        "Other": 38,
+        "School": 40,
+        "Security": 35,
+        "Self-employed": 35,
+        "Trade: type 3": 35,
+        "Trade: type 7": 36,
+        "Transport: type 4": 36
+      },
+      "rare": [
+        "Advertising",
+        "Agriculture",
+        "Bank",
+        "Cleaning",
+        "Culture",
+        "Electricity",
+        "Emergency",
+        "Hotel",
+        "Housing",
+        "Industry: type 1",
+        "Industry: type 10",
+        "Industry: type 11",
+        "Industry: type 12",
+        "Industry: type 13",
+        "Industry: type 2",
+        "Industry: type 4",
+        "Industry: type 5",
+        "Industry: type 6",
+        "Industry: type 7",
+        "Industry: type 8",
+        "Insurance",
+        "Legal Services",
+        "Military",
+        "Mobile",
+        "Police",
+        "Postal",
+        "Realtor",
+        "Religion",
+        "Restaurant",
+        "Security Ministries",
+        "Services",
+        "Telecom",
+        "Trade: type 1",
+        "Trade: type 2",
+        "Trade: type 4",
+        "Trade: type 5",
+        "Trade: type 6",
+        "Transport: type 1",
+        "Transport: type 2",
+        "Transport: type 3",
+        "University"
+      ],
+      "other_points": 38,
+      "ui": {
+        "options": [
+          "Advertising",
+          "Agriculture",
+          "Bank",
+          "Business Entity Type 1",
+          "Business Entity Type 2",
+          "Business Entity Type 3",
+          "Cleaning",
+          "Construction",
+          "Culture",
+          "Electricity",
+          "Emergency",
+          "Government",
+          "Hotel",
+          "Housing",
+          "Industry: type 1",
+          "Industry: type 10",
+          "Industry: type 11",
+          "Industry: type 12",
+          "Industry: type 13",
+          "Industry: type 2",
+          "Industry: type 3",
+          "Industry: type 4",
+          "Industry: type 5",
+          "Industry: type 6",
+          "Industry: type 7",
+          "Industry: type 8",
+          "Industry: type 9",
+          "Insurance",
+          "Kindergarten",
+          "Legal Services",
+          "MISSING",
+          "Medicine",
+          "Military",
+          "Mobile",
+          "Other",
+          "Police",
+          "Postal",
+          "Realtor",
+          "Religion",
+          "Restaurant",
+          "School",
+          "Security",
+          "Security Ministries",
+          "Self-employed",
+          "Services",
+          "Telecom",
+          "Trade: type 1",
+          "Trade: type 2",
+          "Trade: type 3",
+          "Trade: type 4",
+          "Trade: type 5",
+          "Trade: type 6",
+          "Trade: type 7",
+          "Transport: type 1",
+          "Transport: type 2",
+          "Transport: type 3",
+          "Transport: type 4",
+          "University"
+        ],
+        "default": "Business Entity Type 3"
+      }
+    },
+    "NAME_EDUCATION_TYPE": {
+      "type": "categorical",
+      "coef": -0.5828314227207538,
+      "points": {
+        "Higher education": 44,
+        "Incomplete higher": 36,
+        "Lower secondary": 31,
+        "OTHER": 68,
+        "Secondary / secondary special": 35
+      },
+      "rare": [
+        "Academic degree"
+      ],
+      "other_points": 68,
+      "ui": {
+        "options": [
+          "Academic degree",
+          "Higher education",
+          "Incomplete higher",
+          "Lower secondary",
+          "Secondary / secondary special"
+        ],
+        "default": "Secondary / secondary special"
+      }
+    },
+    "GOODS_CREDIT_RATIO": {
+      "type": "numeric",
+      "coef": -0.7201333575890803,
+      "edges": [
+        -Infinity,
+        0.8938148015731141,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 0.8938)",
+        "[0.8938, inf)"
+      ],
+      "points": {
+        "[-inf, 0.8938)": 33,
+        "[0.8938, inf)": 42,
+        "MISSING": 38
+      },
+      "ui": {
+        "median": 0.8938148015731141,
+        "low": 0.6778741865509761,
+        "high": 1.0,
+        "can_be_missing": true
+      }
+    },
+    "YEARS_LAST_PHONE_CHANGE": {
+      "type": "numeric",
+      "coef": -0.27318324816837813,
+      "edges": [
+        -Infinity,
+        0.7501711156741958,
+        2.0725530458590007,
+        4.290212183436003,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 0.7502)",
+        "[0.7502, 2.073)",
+        "[2.073, 4.29)",
+        "[4.29, inf)"
+      ],
+      "points": {
+        "[-inf, 0.7502)": 36,
+        "[0.7502, 2.073)": 36,
+        "[2.073, 4.29)": 38,
+        "[4.29, inf)": 40,
+        "MISSING": 27
+      },
+      "ui": {
+        "median": 2.0725530458590007,
+        "low": -0.0,
+        "high": 8.61327857631759,
+        "can_be_missing": true
+      }
+    },
+    "YEARS_ID_PUBLISH": {
+      "type": "numeric",
+      "coef": -0.16945954345004632,
+      "edges": [
+        -Infinity,
+        2.4202600958247777,
+        4.695414099931554,
+        6.882956878850103,
+        8.906228610540726,
+        10.89390828199863,
+        11.770020533880903,
+        12.706365503080082,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 2.42)",
+        "[2.42, 4.695)",
+        "[4.695, 6.883)",
+        "[6.883, 8.906)",
+        "[8.906, 10.89)",
+        "[10.89, 11.77)",
+        "[11.77, 12.71)",
+        "[12.71, inf)"
+      ],
+      "points": {
+        "[-inf, 2.42)": 36,
+        "[2.42, 4.695)": 36,
+        "[4.695, 6.883)": 37,
+        "[6.883, 8.906)": 37,
+        "[8.906, 10.89)": 37,
+        "[10.89, 11.77)": 38,
+        "[11.77, 12.71)": 38,
+        "[12.71, inf)": 39,
+        "MISSING": 37
+      },
+      "ui": {
+        "median": 8.906228610540726,
+        "low": 0.16700889801505817,
+        "high": 14.910335386721425,
+        "can_be_missing": false
+      }
+    },
+    "FLAG_DOCUMENT_3": {
+      "type": "numeric",
+      "coef": -0.5168816058266985,
+      "edges": [
+        -Infinity,
+        1.0,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 1)",
+        "[1, inf)"
+      ],
+      "points": {
+        "[-inf, 1)": 42,
+        "[1, inf)": 36,
+        "MISSING": 37
+      },
+      "ui": {
+        "median": 1.0,
+        "low": 0.0,
+        "high": 1.0,
+        "can_be_missing": false
+      }
+    },
+    "REGION_RATING_CLIENT": {
+      "type": "numeric",
+      "coef": -0.41196767049424604,
+      "edges": [
+        -Infinity,
+        2.0,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 2)",
+        "[2, inf)"
+      ],
+      "points": {
+        "[-inf, 2)": 44,
+        "[2, inf)": 37,
+        "MISSING": 37
+      },
+      "ui": {
+        "median": 2.0,
+        "low": 1.0,
+        "high": 3.0,
+        "can_be_missing": false
+      }
+    },
+    "NAME_FAMILY_STATUS": {
+      "type": "categorical",
+      "coef": -0.2391846713429968,
+      "points": {
+        "Civil marriage": 36,
+        "Married": 38,
+        "OTHER": 28,
+        "Separated": 37,
+        "Single / not married": 36,
+        "Widow": 39
+      },
+      "rare": [
+        "Unknown"
+      ],
+      "other_points": 28,
+      "ui": {
+        "options": [
+          "Civil marriage",
+          "Married",
+          "Separated",
+          "Single / not married",
+          "Unknown",
+          "Widow"
+        ],
+        "default": "Married"
+      }
+    },
+    "CREDIT_TERM_MONTHS": {
+      "type": "numeric",
+      "coef": -0.46937451423280974,
+      "edges": [
+        -Infinity,
+        220.4,
+        283.24050632911394,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 220.4)",
+        "[220.4, 283.2)",
+        "[283.2, inf)"
+      ],
+      "points": {
+        "[-inf, 220.4)": 36,
+        "[220.4, 283.2)": 36,
+        "[283.2, inf)": 40,
+        "MISSING": 43
+      },
+      "ui": {
+        "median": 240.0,
+        "low": 104.99390220262853,
+        "high": 453.53484959647835,
+        "can_be_missing": true
+      }
+    },
+    "OWN_CAR_AGE": {
+      "type": "numeric",
+      "coef": -0.6204475830206042,
+      "edges": [
+        -Infinity,
+        5.0,
+        9.0,
+        15.0,
+        Infinity
+      ],
+      "labels": [
+        "[-inf, 5)",
+        "[5, 9)",
+        "[9, 15)",
+        "[15, inf)"
+      ],
+      "points": {
+        "[-inf, 5)": 43,
+        "[5, 9)": 44,
+        "[9, 15)": 38,
+        "[15, inf)": 35,
+        "MISSING": 36
+      },
+      "ui": {
+        "median": 9.0,
+        "low": 0.0,
+        "high": 64.0,
+        "can_be_missing": true
+      }
+    }
+  },
+  "cutoff": 535,
+  "band_edges": [
+    544,
+    562,
+    576,
+    591
+  ],
+  "band_labels": [
+    "E (highest risk)",
+    "D",
+    "C",
+    "B",
+    "A (lowest risk)"
+  ]
+}
